@@ -1,0 +1,112 @@
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(120deg, #fbc2eb, #a6c1ee);
+  background-size: 300% 300%;
+  animation: bgMove 12s ease infinite;
+}
+
+@keyframes bgMove {
+  0% { background-position: left; }
+  50% { background-position: right; }
+  100% { background-position: left; }
+}
+
+.container {
+  max-width: 650px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: white;
+  font-size: 36px;
+  text-shadow: 2px 4px 15px rgba(0,0,0,0.2);
+}
+
+/* BOX */
+#authBox, #postBox {
+  background: rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 15px;
+  margin-bottom: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* INPUT */
+input, textarea {
+  width: 100%;
+  padding: 12px;
+  margin-top: 8px;
+  border: none;
+  border-radius: 12px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+/* BUTTON */
+button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 8px;
+  background: linear-gradient(45deg, #ff7eb9, #ff65a3);
+  color: white;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+/* POST */
+.post {
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 18px;
+  padding: 15px;
+  margin-top: 15px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* COMMENT */
+.comment {
+  margin-left: 15px;
+  margin-top: 6px;
+  font-size: 14px;
+  background: #ffe6f2;
+  padding: 6px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* DELETE BUTTONS */
+.comment button {
+  background: transparent;
+  border: none;
+  color: red;
+  cursor: pointer;
+}
+
+.deletePostBtn {
+  background: linear-gradient(45deg, #ff4d6d, #ff0000);
+  margin-left: 10px;
+  font-size: 12px;
+  padding: 6px 10px;
+  border-radius: 8px;
+}
+
+/* LOGOUT */
+.logout {
+  background: linear-gradient(45deg, #ff4d6d, #ff758f);
+}
+
+/* HIDE */
+.hidden {
+  display: none;
+}
